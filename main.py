@@ -12,7 +12,7 @@ elif func == "+":
 elif func == "-":
     print (f"Your answer is {subtract:.2f}")
 elif second_num == "0":
-    print ("Don't divide by zero, idiot.")
+    print ("Division by zero is not possible.")
 elif func == "/":
     print (f"Your answer is {div:.2f}")
 else:
